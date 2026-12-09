@@ -27,12 +27,12 @@ Publish the website in Localhost.
 ## PROGRAM :
 ```
 index.html
-
-<head>
+<html>
+ <head>
     <title>Simple Calculator</title>
     <link rel="stylesheet" href="style.css">
-</head>
-<body>
+ </head>
+ <body>
 
     <div class="calculator">
         <h2><i>My Calculator</i></h2>
@@ -70,7 +70,7 @@ index.html
 
     <script src="scripts.js"></script>
 
-</body>
+ </body>
 </html>
 
 javascript
