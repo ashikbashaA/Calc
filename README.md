@@ -121,7 +121,7 @@ input {
     text-align: right;
 }
 
-.buttons {
+buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
@@ -133,7 +133,7 @@ button {
     cursor: pointer;
 }
 
-.equal {
+equal {
     background-color:  white;
 }
 
