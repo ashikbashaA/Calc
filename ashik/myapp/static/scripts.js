@@ -1,18 +1,14 @@
-let display = document.getElementById("display");
+function AppendNumber(x) {
+    document.getElementById('t1').value += x;
 
-function add(value) {
-    display.value = display.value + value;
 }
-
-function clearDisplay() {
-    display.value = "";
+function AppendOperator(y) {
+    document.getElementById('t1').value += y;
 }
-
-function calculate() {
-    try {
-        display.value = eval(display.value);
-    }
-    catch {
-        display.value = "Error";
-    }
+function AC() {
+    document.getElementById('t1').value = " ";
+}
+function result() {
+    var expr = document.getElementById('t1').value;
+    document.getElementById('t1').value = eval(expr);
 }
